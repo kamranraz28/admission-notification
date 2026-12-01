@@ -142,6 +142,32 @@
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-11-29T07:06:43+06:00",
       "last_notified_at": "2026-11-29T07:06:43+06:00"
+    },
+    "ru|জanuয-র-2027-ড-স-ম-বর-2027|md": {
+      "university": "University of Rajshahi",
+      "session": "জanuয়ারি'2027-ডিসেম্বর'2027",
+      "program": "MD",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": "https://www.ru.ac.bd/english/wp-content/uploads/sites/71/2026/11/14th-Batch-EMA-Circular20261125_14490197.pdf",
+      "notice_url": "https://www.ru.ac.bd/blog/notice/%E0%A6%87%E0%A6%82%E0%A6%B0%E0%A7%87%E0%A6%9C%E0%A7%80-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B2/",
+      "source_url": "https://www.ru.ac.bd/blog/notice/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF-3/",
+      "first_notified_at": "2026-12-01T21:06:49+06:00",
+      "last_notified_at": "2026-12-01T21:06:49+06:00"
+    },
+    "cou|not-stated|undergraduate": {
+      "university": "Comilla University",
+      "session": "Not stated",
+      "program": "Undergraduate",
+      "status": "Application Started",
+      "start_date": "2026-11-24",
+      "deadline": "2026-12-15",
+      "apply_url": null,
+      "notice_url": "https://cou.ac.bd/",
+      "source_url": "https://cou.ac.bd/",
+      "first_notified_at": "2026-12-01T21:07:20+06:00",
+      "last_notified_at": "2026-12-01T21:07:20+06:00"
     }
   }
 }
