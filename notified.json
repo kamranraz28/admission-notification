@@ -168,6 +168,19 @@
       "source_url": "https://cou.ac.bd/",
       "first_notified_at": "2026-12-01T21:07:20+06:00",
       "last_notified_at": "2026-12-01T21:07:20+06:00"
+    },
+    "cou|2026-2027|undergraduate": {
+      "university": "Comilla University",
+      "session": "2026-2027",
+      "program": "Undergraduate",
+      "status": "Application Started",
+      "start_date": "2026-11-24",
+      "deadline": "2026-12-15",
+      "apply_url": "https://cou.ac.bd/",
+      "notice_url": "https://cou.ac.bd/",
+      "source_url": "https://cou.ac.bd/",
+      "first_notified_at": "2026-12-02T19:43:47+06:00",
+      "last_notified_at": "2026-12-02T19:43:47+06:00"
     }
   }
 }
