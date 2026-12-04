@@ -46,11 +46,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgramV3?ecat=4",
-      "notice_url": "https://bup.edu.bd/public/upload/news/20261118_1794972706.pdf",
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgram.aspx?ecat=6",
+      "notice_url": "https://admission.bup.edu.bd/Upload/Notices/BUP%20Admission%20Advertisement%202026-2027.pdf",
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-11-23T06:39:46+06:00",
-      "last_notified_at": "2026-12-03T23:57:44+06:00"
+      "last_notified_at": "2026-12-05T02:31:18+06:00"
     },
     "bup|2026-2027|postgraduate": {
       "university": "Bangladesh University of Professionals (BUP)",
@@ -194,6 +194,19 @@
       "source_url": "https://admission.cu.ac.bd/admission-circular",
       "first_notified_at": "2026-12-04T16:10:41+06:00",
       "last_notified_at": "2026-12-04T16:10:41+06:00"
+    },
+    "bup|2026-2027|masters-programs": {
+      "university": "Bangladesh University of Professionals (BUP)",
+      "session": "2026-2027",
+      "program": "Masters Programs",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgram.aspx?ecat=6",
+      "notice_url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20Notice%20(Jan-2027).pdf",
+      "source_url": "https://admission.bup.edu.bd/admission/Home",
+      "first_notified_at": "2026-12-05T02:31:19+06:00",
+      "last_notified_at": "2026-12-05T02:31:19+06:00"
     }
   }
 }
