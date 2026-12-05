@@ -220,6 +220,19 @@
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-12-05T12:50:04+06:00",
       "last_notified_at": "2026-12-05T12:50:04+06:00"
+    },
+    "bup|january-2027|mba-professional": {
+      "university": "Bangladesh University of Professionals (BUP)",
+      "session": "January 2027",
+      "program": "MBA (Professional)",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgramPostdoctoral.aspx",
+      "notice_url": "https://admission.bup.edu.bd/Upload/Notices/MBA%20(Professiona)%20Admission%20Final%20Result%20Jan-April%202027.pdf",
+      "source_url": "https://admission.bup.edu.bd/admission/Home",
+      "first_notified_at": "2026-12-05T22:55:28+06:00",
+      "last_notified_at": "2026-12-05T22:55:28+06:00"
     }
   }
 }
