@@ -46,11 +46,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgram?ecat=6",
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgram.aspx?ecat=6",
       "notice_url": "https://admission.bup.edu.bd/Upload/Notices/BUP%20Admission%20Advertisement%202026-2027.pdf",
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-11-23T06:39:46+06:00",
-      "last_notified_at": "2026-12-05T12:50:04+06:00"
+      "last_notified_at": "2026-12-06T07:33:28+06:00"
     },
     "bup|2026-2027|postgraduate": {
       "university": "Bangladesh University of Professionals (BUP)",
@@ -233,6 +233,19 @@
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-12-05T22:55:28+06:00",
       "last_notified_at": "2026-12-05T22:55:28+06:00"
+    },
+    "bup|january-2027|llm-professional": {
+      "university": "Bangladesh University of Professionals (BUP)",
+      "session": "January 2027",
+      "program": "LLM (Professional)",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgramV3.aspx?ecat=4",
+      "notice_url": "https://admission.bup.edu.bd/Upload/Notices/LLM_Admission_Circular_29th_Batch_Compact-2.pdf",
+      "source_url": "https://admission.bup.edu.bd/admission/Home",
+      "first_notified_at": "2026-12-06T07:33:28+06:00",
+      "last_notified_at": "2026-12-06T07:33:28+06:00"
     }
   }
 }
