@@ -246,6 +246,32 @@
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-12-06T07:33:28+06:00",
       "last_notified_at": "2026-12-06T07:33:28+06:00"
+    },
+    "bup|2026-2027|postdoctoral-research-and-fellowship": {
+      "university": "Bangladesh University of Professionals (BUP)",
+      "session": "2026-2027",
+      "program": "Postdoctoral Research and Fellowship",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgramPostdoctoral.aspx",
+      "notice_url": "https://chsr-admission.bup.edu.bd/Upload/Notices/03.%20BUP%20Postdoctoral%20Admission%20Notice%20(Session%202027%E2%80%932028).pdf",
+      "source_url": "https://chsr-admission.bup.edu.bd/Admission/Home",
+      "first_notified_at": "2026-12-09T16:27:45+06:00",
+      "last_notified_at": "2026-12-09T16:27:45+06:00"
+    },
+    "bup|2026-2027|bachelors-programs": {
+      "university": "Bangladesh University of Professionals (BUP)",
+      "session": "2026-2027",
+      "program": "Bachelors Programs",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": "https://chsr-admission.bup.edu.bd/Admission/Candidate/SelectProgramV3.aspx?ecat=4",
+      "notice_url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20circular%20-%20MPH%20Jan-2027.pdf",
+      "source_url": "https://admission.bup.edu.bd/admission/Home",
+      "first_notified_at": "2026-12-09T16:27:45+06:00",
+      "last_notified_at": "2026-12-09T16:27:45+06:00"
     }
   }
 }
