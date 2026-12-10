@@ -278,13 +278,13 @@
       "session": "2026-2027",
       "program": "Undergraduate",
       "status": "Application Started",
-      "start_date": null,
-      "deadline": null,
-      "apply_url": "https://apply.ku.ac.bd/",
+      "start_date": "2026-12-10",
+      "deadline": "2027-01-10",
+      "apply_url": "https://admission.ku.ac.bd/",
       "notice_url": "https://admission.ku.ac.bd/",
       "source_url": "https://admission.ku.ac.bd/",
       "first_notified_at": "2026-12-10T08:42:09+06:00",
-      "last_notified_at": "2026-12-10T08:42:09+06:00"
+      "last_notified_at": "2026-12-11T01:24:00+06:00"
     },
     "cou|2026-2027|master-s-in-english-weekend-program": {
       "university": "Comilla University",
