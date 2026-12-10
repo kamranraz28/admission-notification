@@ -46,11 +46,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgram?ecat=6",
-      "notice_url": "https://bup.edu.bd/public/upload/news/20261118_1794972706.pdf",
-      "source_url": "https://bup.edu.bd/",
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgram.aspx?ecat=6",
+      "notice_url": "https://admission.bup.edu.bd/Upload/Notices/BUP%20Admission%20Advertisement%202026-2027.pdf",
+      "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-11-23T06:39:46+06:00",
-      "last_notified_at": "2026-12-09T05:19:43+06:00"
+      "last_notified_at": "2026-12-10T08:41:06+06:00"
     },
     "bup|2026-2027|postgraduate": {
       "university": "Bangladesh University of Professionals (BUP)",
@@ -59,11 +59,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgram?ecat=6",
-      "notice_url": "https://admission.bup.edu.bd/Upload/Notices/BUP%20Admission%20Advertisement%202026-2027.pdf",
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgram.aspx?ecat=6",
+      "notice_url": "https://admission.bup.edu.bd/Upload/Notices/Admission%20circular%20-%20MPH%20Jan-2027.pdf",
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-11-23T06:39:47+06:00",
-      "last_notified_at": "2026-12-08T16:22:58+06:00"
+      "last_notified_at": "2026-12-10T08:41:06+06:00"
     },
     "bup|2026-2027|masters-in-cyber-security-professional": {
       "university": "Bangladesh University of Professionals (BUP)",
@@ -187,13 +187,13 @@
       "session": "2026-2027",
       "program": "Undergraduate",
       "status": "Application Started",
-      "start_date": null,
-      "deadline": null,
+      "start_date": "2026-12-10",
+      "deadline": "2027-01-10",
       "apply_url": "https://admission.cu.ac.bd/application-process",
-      "notice_url": "https://admission.cu.ac.bd/admission-circular",
-      "source_url": "https://admission.cu.ac.bd/admission-circular",
+      "notice_url": "https://admission.cu.ac.bd/notice",
+      "source_url": "https://admission.cu.ac.bd/schedule",
       "first_notified_at": "2026-12-04T16:10:41+06:00",
-      "last_notified_at": "2026-12-04T16:10:41+06:00"
+      "last_notified_at": "2026-12-10T08:41:36+06:00"
     },
     "bup|2026-2027|masters-programs": {
       "university": "Bangladesh University of Professionals (BUP)",
@@ -272,6 +272,32 @@
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-12-09T16:27:45+06:00",
       "last_notified_at": "2026-12-09T16:27:45+06:00"
+    },
+    "ku|2026-2027|undergraduate": {
+      "university": "Khulna University",
+      "session": "2026-2027",
+      "program": "Undergraduate",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": "https://apply.ku.ac.bd/",
+      "notice_url": "https://admission.ku.ac.bd/",
+      "source_url": "https://admission.ku.ac.bd/",
+      "first_notified_at": "2026-12-10T08:42:09+06:00",
+      "last_notified_at": "2026-12-10T08:42:09+06:00"
+    },
+    "cou|2026-2027|master-s-in-english-weekend-program": {
+      "university": "Comilla University",
+      "session": "2026-2027",
+      "program": "Master's in English (Weekend) Program",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": null,
+      "notice_url": "https://cou.ac.bd/",
+      "source_url": "https://cou.ac.bd/",
+      "first_notified_at": "2026-12-10T08:42:23+06:00",
+      "last_notified_at": "2026-12-10T08:42:23+06:00"
     }
   }
 }
