@@ -241,11 +241,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgramV3.aspx?ecat=4",
+      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgramV3?ecat=4",
       "notice_url": "https://admission.bup.edu.bd/Upload/Notices/LLM_Admission_Circular_29th_Batch_Compact-2.pdf",
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-12-06T07:33:28+06:00",
-      "last_notified_at": "2026-12-06T07:33:28+06:00"
+      "last_notified_at": "2026-12-11T16:02:55+06:00"
     },
     "bup|2026-2027|postdoctoral-research-and-fellowship": {
       "university": "Bangladesh University of Professionals (BUP)",
