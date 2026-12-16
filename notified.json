@@ -19,12 +19,12 @@
       "program": "Undergraduate",
       "status": "Application Started",
       "start_date": "2026-11-22",
-      "deadline": "2026-12-15",
+      "deadline": "2026-12-18",
       "apply_url": "https://juadmission.org/application",
-      "notice_url": "https://juniv.edu/discussion/18670",
+      "notice_url": "https://api.juadmission.org/storage/uploads/2026-2027/notice/notice_6_1797332775ab91.pdf",
       "source_url": "https://juadmission.org/application-instruction",
       "first_notified_at": "2026-11-22T15:31:38+06:00",
-      "last_notified_at": "2026-11-22T15:31:38+06:00"
+      "last_notified_at": "2026-12-16T21:11:39+06:00"
     },
     "cou|2025-2026|undergraduate": {
       "university": "Comilla University",
@@ -46,11 +46,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgramV3?ecat=4",
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgram.aspx?ecat=6",
       "notice_url": "https://bup.edu.bd/public/upload/news/20261118_1794972706.pdf",
-      "source_url": "https://admission.bup.edu.bd/admission/Home",
+      "source_url": "https://bup.edu.bd/",
       "first_notified_at": "2026-11-23T06:39:46+06:00",
-      "last_notified_at": "2026-12-12T11:30:12+06:00"
+      "last_notified_at": "2026-12-16T21:12:02+06:00"
     },
     "bup|2026-2027|postgraduate": {
       "university": "Bangladesh University of Professionals (BUP)",
@@ -59,11 +59,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgram?ecat=6",
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgram.aspx?ecat=6",
       "notice_url": "https://admission.bup.edu.bd/Upload/Notices/BUP_Scan_.pdf",
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-11-23T06:39:47+06:00",
-      "last_notified_at": "2026-12-12T11:30:12+06:00"
+      "last_notified_at": "2026-12-16T21:12:02+06:00"
     },
     "bup|2026-2027|masters-in-cyber-security-professional": {
       "university": "Bangladesh University of Professionals (BUP)",
