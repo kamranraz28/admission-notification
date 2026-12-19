@@ -215,11 +215,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgram?ecat=6",
-      "notice_url": "https://admission.bup.edu.bd/Upload/Notices/Extended%20MDS%20(Professional)%20Admission%20Advertisement%20(Session%202026-2027).pdf",
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgramPostdoctoral.aspx",
+      "notice_url": "https://admission.bup.edu.bd/admission/Home",
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-12-05T12:50:04+06:00",
-      "last_notified_at": "2026-12-17T04:58:29+06:00"
+      "last_notified_at": "2026-12-20T04:52:28+06:00"
     },
     "bup|january-2027|mba-professional": {
       "university": "Bangladesh University of Professionals (BUP)",
