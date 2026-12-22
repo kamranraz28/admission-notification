@@ -345,11 +345,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": null,
+      "apply_url": "https://ku.ac.bd/notices",
       "notice_url": "https://ku.ac.bd/notices",
       "source_url": "https://ku.ac.bd/notices",
       "first_notified_at": "2026-12-18T20:49:11+06:00",
-      "last_notified_at": "2026-12-18T20:49:11+06:00"
+      "last_notified_at": "2026-12-23T00:58:23+06:00"
     }
   }
 }
