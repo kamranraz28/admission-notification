@@ -187,13 +187,13 @@
       "session": "2026-2027",
       "program": "Undergraduate",
       "status": "Application Started",
-      "start_date": "2026-09-01",
-      "deadline": "2026-12-31",
+      "start_date": "2026-12-10",
+      "deadline": "2027-01-10",
       "apply_url": "https://admission.cu.ac.bd/application-process",
-      "notice_url": "https://admission.cu.ac.bd/admission-circular",
-      "source_url": "https://admission.cu.ac.bd/admission-circular",
+      "notice_url": "https://admission.cu.ac.bd/notice",
+      "source_url": "https://admission.cu.ac.bd/schedule",
       "first_notified_at": "2026-12-04T16:10:41+06:00",
-      "last_notified_at": "2026-12-19T19:56:36+06:00"
+      "last_notified_at": "2026-12-23T06:16:13+06:00"
     },
     "bup|2026-2027|masters-programs": {
       "university": "Bangladesh University of Professionals (BUP)",
