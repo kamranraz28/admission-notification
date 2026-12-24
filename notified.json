@@ -46,11 +46,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgram?ecat=6",
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgram.aspx?ecat=6",
       "notice_url": "https://admission.bup.edu.bd/Upload/Notices/BUP%20Admission%20Advertisement%202026-2027.pdf",
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-11-23T06:39:46+06:00",
-      "last_notified_at": "2026-12-20T20:11:44+06:00"
+      "last_notified_at": "2026-12-24T17:15:50+06:00"
     },
     "bup|2026-2027|postgraduate": {
       "university": "Bangladesh University of Professionals (BUP)",
@@ -202,11 +202,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgram?ecat=6",
+      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgram.aspx?ecat=6",
       "notice_url": "https://admission.bup.edu.bd/Upload/Notices/BUP%20Admission%20Advertisement%202026-2027.pdf",
       "source_url": "https://admission.bup.edu.bd/admission/Home",
       "first_notified_at": "2026-12-05T02:31:19+06:00",
-      "last_notified_at": "2026-12-17T20:58:34+06:00"
+      "last_notified_at": "2026-12-24T17:15:50+06:00"
     },
     "bup|2026-2027|mba-professional": {
       "university": "Bangladesh University of Professionals (BUP)",
