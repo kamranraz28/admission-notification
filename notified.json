@@ -402,6 +402,19 @@
       "source_url": "https://cou.ac.bd/admission",
       "first_notified_at": "2026-12-25T11:45:48+06:00",
       "last_notified_at": "2026-12-25T11:45:48+06:00"
+    },
+    "cou|17th-batch|executive-m-sc-in-computer-science-emcs": {
+      "university": "Comilla University",
+      "session": "17th Batch",
+      "program": "Executive M.Sc. in Computer Science (EMCS)",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": null,
+      "notice_url": "https://cou.ac.bd/admission",
+      "source_url": "https://cou.ac.bd/admission",
+      "first_notified_at": "2026-12-26T03:12:48+06:00",
+      "last_notified_at": "2026-12-26T03:12:48+06:00"
     }
   }
 }
