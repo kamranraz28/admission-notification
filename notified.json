@@ -46,11 +46,11 @@
       "status": "Application Started",
       "start_date": null,
       "deadline": null,
-      "apply_url": "https://admission.bup.edu.bd/admission/Candidate/SelectProgram.aspx?ecat=6",
-      "notice_url": "https://admission.bup.edu.bd/Upload/Notices/BUP%20Admission%20Advertisement%202026-2027.pdf",
-      "source_url": "https://admission.bup.edu.bd/admission/Home",
+      "apply_url": "https://admission.bup.edu.bd/Admission/Candidate/SelectProgramV3?ecat=4",
+      "notice_url": "https://bup.edu.bd/public/upload/news/20261118_1794972706.pdf",
+      "source_url": "https://bup.edu.bd/",
       "first_notified_at": "2026-11-23T06:39:46+06:00",
-      "last_notified_at": "2026-12-24T17:15:50+06:00"
+      "last_notified_at": "2026-12-25T11:44:47+06:00"
     },
     "bup|2026-2027|postgraduate": {
       "university": "Bangladesh University of Professionals (BUP)",
@@ -350,6 +350,58 @@
       "source_url": "https://ku.ac.bd/notices",
       "first_notified_at": "2026-12-18T20:49:11+06:00",
       "last_notified_at": "2026-12-23T00:58:23+06:00"
+    },
+    "cou|2026-2027|emcs": {
+      "university": "Comilla University",
+      "session": "2026-2027",
+      "program": "EMCS",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": null,
+      "notice_url": "https://cou.ac.bd/admission",
+      "source_url": "https://cou.ac.bd/admission",
+      "first_notified_at": "2026-12-25T11:45:47+06:00",
+      "last_notified_at": "2026-12-25T11:45:47+06:00"
+    },
+    "cou|2026-2027|ema": {
+      "university": "Comilla University",
+      "session": "2026-2027",
+      "program": "EMA",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": null,
+      "notice_url": "https://cou.ac.bd/admission",
+      "source_url": "https://cou.ac.bd/admission",
+      "first_notified_at": "2026-12-25T11:45:47+06:00",
+      "last_notified_at": "2026-12-25T11:45:47+06:00"
+    },
+    "cou|2026-2027|emict": {
+      "university": "Comilla University",
+      "session": "2026-2027",
+      "program": "EMICT",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": null,
+      "notice_url": "https://cou.ac.bd/admission",
+      "source_url": "https://cou.ac.bd/admission",
+      "first_notified_at": "2026-12-25T11:45:47+06:00",
+      "last_notified_at": "2026-12-25T11:45:47+06:00"
+    },
+    "cou|2026-2027|mba-executive": {
+      "university": "Comilla University",
+      "session": "2026-2027",
+      "program": "MBA (Executive)",
+      "status": "Application Started",
+      "start_date": null,
+      "deadline": null,
+      "apply_url": null,
+      "notice_url": "https://cou.ac.bd/admission",
+      "source_url": "https://cou.ac.bd/admission",
+      "first_notified_at": "2026-12-25T11:45:48+06:00",
+      "last_notified_at": "2026-12-25T11:45:48+06:00"
     }
   }
 }
